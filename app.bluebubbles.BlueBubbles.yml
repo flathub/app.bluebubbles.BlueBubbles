@@ -129,8 +129,8 @@ modules:
         only-arches:
           - x86_64
         dest: bluebubbles
-        url: https://github.com/BlueBubblesApp/bluebubbles-app/releases/download/v2.1.6%2Bdesktop.96/bluebubbles-linux-x86_64.tar.gz
-        sha256: 10d52a9c1f9180ec8ae2e180bf9d52070f39d6f4d4da63526ca7ba1406603150
+        url: https://github.com/BlueBubblesApp/bluebubbles-app/releases/download/v2.2.0%2B97/bluebubbles-linux-x86_64.tar.gz
+        sha256: 43119e0f26136d4575a299f4c48b7de1c55aa3bc0ed11a87a2b5b7f6f72f8824
         x-checker-data:
           type: json
           is-main-source: true
@@ -145,8 +145,8 @@ modules:
         only-arches:
           - aarch64
         dest: bluebubbles
-        url: https://github.com/BlueBubblesApp/bluebubbles-app/releases/download/v2.1.6%2Bdesktop.96/bluebubbles-linux-aarch64.tar.gz
-        sha256: bd92dd372c6c495bf79a86d90f3ed7cd2dc73b00866ca632636e68aa1dac1d20
+        url: https://github.com/BlueBubblesApp/bluebubbles-app/releases/download/v2.2.0%2B97/bluebubbles-linux-aarch64.tar.gz
+        sha256: b4843f9f17dda609fd5939ed4b757d93fa3d3c45bac646bcbabb29582ddbeeb2
         x-checker-data:
           type: json
           url: https://api.github.com/repos/BlueBubblesApp/bluebubbles-app/releases
@@ -157,8 +157,8 @@ modules:
             | last | contains("android"))) | not)) | .assets[] | select(.name == "bluebubbles-linux-aarch64.tar.gz")
             | .browser_download_url
       - type: file
-        url: https://raw.githubusercontent.com/BlueBubblesApp/bluebubbles-app/refs/tags/v2.1.6%2Bdesktop.96/flatpak/app.bluebubbles.BlueBubbles.metainfo.xml
-        sha256: 358656d720134c5851546e3b802d0225929f79fd0adaeaefa77571d085a2ec3d
+        url: https://raw.githubusercontent.com/BlueBubblesApp/bluebubbles-app/refs/tags/v2.2.0%2B97/flatpak/app.bluebubbles.BlueBubbles.metainfo.xml
+        sha256: fb4d80c7981a49cc53a4d3a1c74a9cd37bbb6955736ecc3e67b171608f7aecd0
         x-checker-data:
           type: json
           url: https://api.github.com/repos/BlueBubblesApp/bluebubbles-app/releases
@@ -181,8 +181,8 @@ modules:
             | last | contains("android"))) | not)) | "https://raw.githubusercontent.com/BlueBubblesApp/bluebubbles-app/refs/tags/"
             + (.tag_name | @uri) + "/flatpak/icon/128x128.png"
       - type: file
-        url: https://raw.githubusercontent.com/BlueBubblesApp/bluebubbles-app/refs/tags/v2.1.1%2B91/flatpak/app.bluebubbles.BlueBubbles.desktop
-        sha256: 575c8f4c1151f5a90e237094f3acef4197810f8d5dac02883931e9de9d6d9363
+        url: https://raw.githubusercontent.com/BlueBubblesApp/bluebubbles-app/refs/tags/v2.2.0%2B97/flatpak/app.bluebubbles.BlueBubbles.desktop
+        sha256: 51bb40e940e2db23a2cabaed277ba4e071b1e9cb2987016539153d3ae5edba8d
         x-checker-data:
           type: json
           url: https://api.github.com/repos/BlueBubblesApp/bluebubbles-app/releases
